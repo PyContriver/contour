@@ -14,8 +14,11 @@ spec:
         app: kuard
     spec:
       containers:
-      - image: gcr.io/kuar-demo/kuard-amd64:1
+      - image: hashicorp/http-echo:0.2.1
         name: kuard
+        args:
+        - "-listen=:8080"
+        - "-text=hello"
 ---
 apiVersion: apps/v1
 kind: Deployment
@@ -33,5 +36,8 @@ spec:
         app: kuard
     spec:
       containers:
-      - image: gcr.io/kuar-demo/kuard-amd64:1
+      - image: hashicorp/http-echo:0.2.1
         name: kuard
+        args:
+        - "-listen=:8080"
+        - "-text=hello"

@@ -195,7 +195,7 @@ In another terminal, make a request to the application via the forwarded port (n
 ```shell
 $ curl -i http://local.projectcontour.io:8888
 ```
-You should receive a 200 response code along with the HTML body of the main `kuard` page.
+You should receive a 200 response code along with a simple response body (e.g. "hello").
 
 You can also open http://local.projectcontour.io:8888/ in a browser.
 
